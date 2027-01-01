@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How often...</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #eef7ec; color: #241a3f; font: 1rem/1.6 system-ui, sans-serif; }
+    main { max-width: 46rem; margin: auto; padding: clamp(1rem, 5vw, 3rem); }
+    h1 { margin: 0; color: #432e83; font-size: clamp(2rem, 7vw, 3rem); line-height: 1.15; }
+    h2 { margin: 0 0 0.5rem; font-size: 1.2rem; }
+    p { margin: 0.35rem 0; }
+    section { margin-top: 1.5rem; }
+    .patterns { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); gap: 0.75rem; }
+    .patterns > div { padding: 0.9rem 1.15rem; border-radius: 0.9rem; background: #dcebd9; }
+    dl { display: grid; grid-template-columns: auto 1fr; gap: 0.25rem 0.9rem; margin: 0.35rem 0; }
+    dt { font-weight: 650; }
+    dd { margin: 0; }
+    ol { padding-inline-start: 1.65rem; }
+    li { margin: 0.7rem 0; padding: 0.7rem 1rem; border-radius: 0.8rem; background: #fff; }
+    li::marker { color: #432e83; font-weight: 700; }
+    mark { padding-inline: 0.12em; border-radius: 0.2em; background: #ffedbb; color: inherit; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1 lang="en">How often...</h1>
+      <p>Hỏi và trả lời về tần suất · Unit 5</p>
+    </header>
+
+    <section aria-labelledby="frequency">
+      <h2 id="frequency">Nói số lần trong một tuần, tháng hoặc năm</h2>
+      <div class="patterns">
+        <div>
+          <strong>Số lần · <span lang="en">time(s)</span></strong>
+          <dl>
+            <dt>1 lần</dt><dd lang="en">once</dd>
+            <dt>2 lần</dt><dd lang="en">twice</dd>
+            <dt>3 lần</dt><dd lang="en">3 times</dd>
+            <dt>4 lần</dt><dd lang="en">4 times</dd>
+          </dl>
+        </div>
+        <div>
+          <strong>Khoảng thời gian</strong>
+          <dl>
+            <dt lang="en">A week</dt><dd>một tuần</dd>
+            <dt lang="en">A month</dt><dd>một tháng</dd>
+            <dt lang="en">A year</dt><dd>một năm</dd>
+          </dl>
+        </div>
+      </div>
+      <p>Ghép số lần với khoảng thời gian. Từ ba lần trở lên, dùng số đếm + <span lang="en">times</span>.</p>
+      <dl>
+        <dt lang="en">Once a week</dt><dd>một lần một tuần</dd>
+        <dt lang="en">Twice a month</dt><dd>hai lần một tháng</dd>
+        <dt lang="en">3 times a year</dt><dd>ba lần một năm</dd>
+      </dl>
+    </section>
+
+    <section aria-labelledby="question">
+      <h2 id="question">Hỏi về tần suất</h2>
+      <p lang="en"><strong>How often + do/does + subject + base verb?</strong></p>
+      <p>Dùng <span lang="en">does</span> với <span lang="en">he, she, it</span> và <span lang="en">do</span> với <span lang="en">I, you, we, they</span>. Sau <span lang="en">do/does</span>, dùng động từ nguyên mẫu.</p>
+      <p lang="en">How often does she study Maths?</p>
+      <p>Cô ấy học Toán bao lâu một lần?</p>
+    </section>
+
+    <section aria-labelledby="examples">
+      <h2 id="examples">Ví dụ trên slide</h2>
+      <ol>
+        <li>
+          <p>Cô ấy học Toán bốn lần một tuần.</p>
+          <p lang="en">She studies Maths <mark>four times a week</mark>.</p>
+        </li>
+        <li>
+          <p>Tôi đi học 5 lần 1 tuần.</p>
+          <p lang="en">I go to school <mark>five times a week</mark>.</p>
+        </li>
+      </ol>
+    </section>
+  </main>
+</body>
+</html>
