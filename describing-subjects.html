@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Describing subjects</title>
+  <style>
+    :root { color-scheme: light; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #eef7ec;
+      color: #241a3f;
+      font: 1rem/1.6 system-ui, sans-serif;
+    }
+    main { max-width: 48rem; margin: auto; padding: clamp(1rem, 5vw, 3rem); }
+    header { margin-bottom: 1.5rem; }
+    h1 { margin: 0; color: #432e83; font-size: clamp(1.9rem, 6vw, 3rem); line-height: 1.15; }
+    h2 { margin: 0 0 0.5rem; font-size: 1.15rem; }
+    p { margin: 0.35rem 0; overflow-wrap: anywhere; }
+    .vocabulary { padding: 1rem 1.25rem; border-radius: 1rem; background: #dcebd9; }
+    .patterns { margin-top: 1.5rem; }
+    dl { display: grid; grid-template-columns: auto 1fr; gap: 0.3rem 1rem; margin: 0; }
+    dt { font-weight: 650; }
+    dd { margin: 0; }
+    ol { padding-inline-start: 1.65rem; }
+    li { margin: 0.7rem 0; padding: 0.8rem 1rem; border-radius: 0.8rem; background: #fff; }
+    li::marker { color: #432e83; font-weight: 700; }
+    .prompt { font-weight: 650; }
+    .note { color: #4d4560; font-size: 0.95rem; }
+    mark { padding-inline: 0.12em; border-radius: 0.2em; background: #ffedbb; color: inherit; }
+    @media (max-width: 26rem) {
+      dl { grid-template-columns: 1fr; }
+      dd + dt { margin-top: 0.35rem; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1 lang="en">Describing subjects</h1>
+      <p>Nói về các môn học · Unit 5</p>
+    </header>
+
+    <section class="vocabulary" aria-labelledby="vocabulary">
+      <h2 id="vocabulary">Từ và cụm từ</h2>
+      <dl>
+        <dt lang="en">Easy</dt><dd>dễ</dd>
+        <dt lang="en">Interesting</dt><dd>thú vị</dd>
+        <dt lang="en">Improve my knowledge</dt><dd>nâng cao hiểu biết của tôi</dd>
+      </dl>
+    </section>
+
+    <section class="patterns" aria-labelledby="patterns">
+      <h2 id="patterns">Mẫu câu</h2>
+      <ol>
+        <li>
+          <p class="prompt">Tôi thấy môn _____ thú vị/dễ</p>
+          <p lang="en">I find _____ <mark>interesting</mark>/<mark>easy</mark>.</p>
+          <p lang="en">I think _____ is <mark>interesting</mark>/<mark>easy</mark>.</p>
+          <p class="note">Điền tên môn học vào chỗ trống, chẳng hạn <span lang="en">math</span>.</p>
+        </li>
+        <li>
+          <p class="prompt">Tôi thích môn _____ nhất.</p>
+          <p lang="en">I like _____ <mark>the most</mark>.</p>
+        </li>
+        <li>
+          <p class="prompt">Môn _____ giúp tôi nâng cao hiểu biết.</p>
+          <p lang="en">_____ helps me (to) <mark>improve my knowledge</mark></p>
+          <p class="note">Sau <span lang="en">helps me</span>, có thể dùng động từ nguyên mẫu có hoặc không có <span lang="en">to</span>.</p>
+        </li>
+        <li>
+          <p class="prompt">Học Tiếng Anh rất dễ.</p>
+          <p lang="en">Learning English is (very) easy.</p>
+        </li>
+        <li>
+          <p class="prompt" lang="en">_____ be reviewing for the test tomorrow.</p>
+          <p lang="en">I am reviewing for the test tomorrow.</p>
+          <p class="note">Có thể điền <span lang="en">I will</span> trước <span lang="en">be reviewing</span>. Câu mẫu <span lang="en">I am reviewing … tomorrow</span> dùng hiện tại tiếp diễn để nói về kế hoạch ngày mai.</p>
+        </li>
+      </ol>
+    </section>
+  </main>
+</body>
+</html>
