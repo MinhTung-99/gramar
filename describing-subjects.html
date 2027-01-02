@@ -21,7 +21,7 @@
       font: 1.125rem/1.5 system-ui, sans-serif;
     }
     .original-slide { display: none; }
-    .lesson, .notes {
+    .lesson {
       width: min(100%, 66rem);
       margin-inline: auto;
       padding-inline: clamp(1rem, 4vw, 2.5rem);
@@ -78,9 +78,6 @@
       -webkit-box-decoration-break: clone;
     }
     .easy { background: var(--pink); }
-    .notes { margin-block-end: 1.5rem; font-size: 1rem; }
-    summary { width: fit-content; cursor: pointer; font-weight: 700; }
-    .notes p { margin: 0.5em 0; }
     @media (min-width: 47.5rem) {
       .content {
         display: grid;
@@ -107,7 +104,6 @@
         clip-path: inset(50%);
         white-space: nowrap;
       }
-      .notes { margin-block-start: 1.25rem; }
     }
   </style>
 </head>
@@ -147,12 +143,6 @@
         </ol>
       </div>
     </div>
-    <details class="notes">
-      <summary>Ghi chú</summary>
-      <p>Điền tên môn học vào chỗ trống, chẳng hạn <span lang="en">math</span>.</p>
-      <p>Sau <span lang="en">helps me</span>, có thể dùng động từ nguyên mẫu có hoặc không có <span lang="en">to</span>.</p>
-      <p>Có thể điền <span lang="en">I will</span> trước <span lang="en">be reviewing</span>. Câu mẫu <span lang="en">I am reviewing … tomorrow</span> dùng hiện tại tiếp diễn để nói về kế hoạch ngày mai.</p>
-    </details>
   </main>
 </body>
 </html>
