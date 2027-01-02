@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Name</title>
+  <style>
+    :root {
+      --ink: #223e59;
+      --surname: #d2e3f3;
+      --middle: #fff1c9;
+      --first: #f4ccce;
+      --line: #dde7ef;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #fdfdfd;
+      color: var(--ink);
+      font: 1.125rem/1.5 ui-rounded, system-ui, sans-serif;
+    }
+    .lesson {
+      width: min(100%, 67rem);
+      margin-inline: auto;
+      padding: clamp(1rem, 4vw, 2.25rem);
+      overflow-wrap: break-word;
+    }
+    h1, p, figure, dl, dd { margin: 0; }
+    h1 {
+      margin-block-end: clamp(0.85rem, 4vw, 1.65rem);
+      font-size: clamp(2.1rem, 7vw, 3.5rem);
+      font-weight: 900;
+      letter-spacing: 0.045em;
+      line-height: 1.12;
+      text-align: center;
+    }
+    .content { display: grid; align-items: start; gap: clamp(1.1rem, 4vw, 2.2rem); }
+    .name-diagram { min-width: 0; text-align: center; }
+    .name-parts { display: grid; grid-template-columns: minmax(0, 1.22fr) repeat(2, minmax(0, 1fr)); gap: 0.4rem; }
+    .name-parts > div { min-width: 0; border-radius: 0.55rem; padding: 0.42rem 0.22rem; }
+    .surname { background: var(--surname); }
+    .middle { background: var(--middle); }
+    .first { background: var(--first); }
+    .name-parts dt { font-size: clamp(0.84rem, 3.4vw, 1rem); font-weight: 650; line-height: 1.25; }
+    .name-parts dd { font-size: clamp(1.12rem, 5.5vw, 2rem); font-weight: 900; }
+    figcaption { margin-block-start: 0.38rem; font-weight: 750; }
+    .name-brace {
+      display: block;
+      width: 100%;
+      aspect-ratio: 685 / 44;
+      margin-block-end: 0.05em;
+      background: url("data:image/webp;base64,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") 50.60240964% 65.00000000% / 112.11678832% 236.36363636% no-repeat;
+      mix-blend-mode: multiply;
+    }
+    .question { margin-block-end: 0.12rem; font-weight: 800; }
+    .dialogue { border: 1px solid var(--line); border-radius: 0.65rem; padding: 0.55rem 0.7rem; }
+    .dialogue + .dialogue { margin-block-start: 0.65rem; }
+    .answer { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 0.35em; }
+    .blank, .spelling { white-space: nowrap; }
+    @media (min-width: 43rem) {
+      .content { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (min-width: 68.75rem) {
+      body {
+        background-image: repeating-linear-gradient(90deg, transparent 0 3.2rem, #6eaff6 3.2rem 3.28rem);
+        background-position: top left;
+        background-size: 100% 0.78rem;
+        background-repeat: no-repeat;
+        border-block-start: 0.1rem solid #6eaff6;
+      }
+      .lesson { width: min(100%, 88rem); padding: clamp(3.2rem, 5vw, 5rem) clamp(2.5rem, 5vw, 4.4rem); }
+      h1 { margin-block-end: clamp(2.5rem, 6vw, 5.5rem); font-size: clamp(3.75rem, 5.25vw, 5.25rem); }
+      .content { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: clamp(2.5rem, 8vw, 7rem); align-items: center; }
+      .name-parts { gap: 0.55rem; }
+      .name-parts > div {
+        display: grid;
+        grid-template-rows: 2.2rem auto 2.2rem;
+        justify-items: center;
+        align-items: center;
+        gap: 0.75rem;
+        padding: 0;
+        background: none;
+      }
+      .name-parts dt, .name-parts dd { padding-inline: 0.32rem; }
+      .name-parts dt { grid-row: 3; font-size: clamp(1.1rem, 1.85vw, 1.6rem); font-weight: 800; }
+      .name-parts dd { grid-row: 2; font-size: clamp(1.85rem, 3.05vw, 3.2rem); white-space: nowrap; }
+      .name-parts .middle dt { grid-row: 1; }
+      .surname dt, .surname dd { background: var(--surname); }
+      .middle dt, .middle dd { background: var(--middle); }
+      .first dt, .first dd { background: var(--first); }
+      figcaption { margin-block-start: 1rem; font-size: clamp(1.35rem, 2.35vw, 2rem); }
+      .dialogues { font-size: clamp(1.45rem, 2.65vw, 2.5rem); }
+      .dialogue { border: 0; padding: 0; }
+      .dialogue + .dialogue { margin-block-start: 1.2rem; }
+      .question { font-weight: 750; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="lesson">
+      <h1>NAME</h1>
+      <div class="content">
+        <figure class="name-diagram">
+          <dl class="name-parts">
+            <div class="surname"><dt>Surname</dt><dd>NGUYEN</dd></div>
+            <div class="middle"><dt>Middle name</dt><dd>MINH</dd></div>
+            <div class="first"><dt>First name</dt><dd>TUNG</dd></div>
+          </dl>
+          <figcaption><span class="name-brace" aria-hidden="true"></span>Full name</figcaption>
+        </figure>
+        <div class="dialogues">
+          <div class="dialogue">
+            <p class="question">What’s your name?</p>
+            <p class="answer"><span aria-hidden="true">-</span><span>My name is <span class="blank">_____</span>.</span></p>
+          </div>
+          <div class="dialogue">
+            <p class="question">How do you <strong>spell</strong> your name?</p>
+            <p class="answer"><span aria-hidden="true">-</span><span>It’s (spelled) <span class="spelling">T-U-N-G</span>, Tung.</span></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
