@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shopping - Mẫu câu</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #30302e;
+      --background: #eaeaea;
+      --surface: #fff;
+      --accent: #ffad9f;
+      --border: #d4d4d4;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--ink);
+      font: 1.0625rem/1.55 system-ui, sans-serif;
+    }
+    main {
+      max-width: 68rem;
+      margin-inline: auto;
+      padding: clamp(1rem, 4vw, 2.5rem);
+      overflow-wrap: break-word;
+    }
+    h1, h2 { line-height: 1.15; }
+    h1 {
+      margin: 0 0 clamp(1rem, 4vw, 2rem);
+      font-size: clamp(2.1rem, 7vw, 4rem);
+    }
+    h2 { margin: 0 0 0.8rem; font-size: clamp(1.4rem, 4vw, 2rem); }
+    .patterns { display: grid; gap: 1rem; }
+    section {
+      padding: clamp(1rem, 3vw, 1.6rem);
+      border: 1px solid var(--border);
+      border-radius: 0.8rem;
+      background: var(--surface);
+    }
+    .examples { display: grid; gap: 1rem; padding-inline-start: 1.25rem; }
+    .translation { display: block; color: #515151; }
+    mark { background: var(--accent); color: inherit; }
+    .source { margin: 0.8rem 0 0; padding-inline-start: 0.85rem; border-inline-start: 3px solid var(--accent); }
+    @media (min-width: 52rem) {
+      .patterns { grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); align-items: start; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1 lang="en">Shopping</h1>
+    <div class="patterns">
+      <section aria-labelledby="shopping-mall">
+        <h2 id="shopping-mall" lang="en">shopping mall</h2>
+        <p>Dùng <strong lang="en">a place to + động từ nguyên mẫu</strong> hoặc <strong lang="en">a place for + động từ thêm -ing</strong> để nói một nơi dùng cho hoạt động gì.</p>
+        <ul class="examples">
+          <li>
+            <span lang="en">The shopping mall is my <mark>favorite place to buy things</mark>.</span>
+            <span class="translation">Trung tâm mua sắm là nơi tôi thích mua đồ nhất.</span>
+          </li>
+          <li>
+            <span lang="en">Shopping malls are my <mark>favorite places for buying things</mark>.</span>
+            <span class="translation">Các trung tâm mua sắm là những nơi tôi thích mua đồ nhất.</span>
+          </li>
+          <li>
+            <span lang="en">I like buying things in the shopping mall.</span>
+            <span class="translation">Tôi thích mua đồ ở trung tâm mua sắm.</span>
+          </li>
+          <li>
+            <span lang="en">Shopping malls have a lot of <mark>discounts</mark>.</span>
+            <span class="translation">Các trung tâm mua sắm có nhiều chương trình giảm giá.</span>
+          </li>
+        </ul>
+        <p>Dùng <strong lang="en">is</strong> với <span lang="en">the shopping mall</span> và <strong lang="en">are</strong> với <span lang="en">shopping malls</span>. Nếu nói về nhiều nơi yêu thích, dùng <strong lang="en">favorite places</strong>.</p>
+        <details>
+          <summary>Câu gốc trên slide</summary>
+          <blockquote class="source" lang="en">Shopping malls are/The shopping mall is my <mark>favorite place for buying things/to buy things</mark>.</blockquote>
+        </details>
+      </section>
+      <section aria-labelledby="shop-from-home">
+        <h2 id="shop-from-home" lang="en">shop from home</h2>
+        <p>Dùng <strong lang="en">often + động từ</strong> để nói về việc thường làm. Mệnh đề bắt đầu bằng <strong lang="en">when</strong> cho biết việc đó thường xảy ra khi nào.</p>
+        <ul class="examples">
+          <li>
+            <span lang="en">I often <mark>shop from home</mark> when I’m too busy.</span>
+            <span class="translation">Tôi thường mua sắm tại nhà khi quá bận.</span>
+          </li>
+        </ul>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
